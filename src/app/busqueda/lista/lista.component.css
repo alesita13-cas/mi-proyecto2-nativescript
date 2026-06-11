@@ -1,0 +1,56 @@
+.search-field {
+  margin: 10;
+  padding: 8;
+  border-width: 1;
+  border-color: #cccccc;
+  border-radius: 5;
+}
+
+.error-label {
+  color: red;
+  font-size: 12;
+  margin-left: 10;
+}
+
+.toast-btn {
+  margin: 5 10;
+  background-color: #6200ee;
+  color: white;
+  border-radius: 5;
+}
+
+.item-container {
+  padding: 10;
+  border-bottom-width: 1;
+  border-bottom-color: #dddddd;
+}
+
+.item-nombre {
+  font-size: 16;
+  font-weight: bold;
+  color: #333333;
+}
+
+.item-categoria {
+  font-size: 13;
+  color: #666666;
+}
+
+.item-precio {
+  font-size: 13;
+  color: #388e3c;
+}
+
+.icon-categoria {
+  font-size: 24;
+  text-align: center;
+  padding: 5;
+}
+
+.btn-detalle {
+  font-size: 12;
+  padding: 5;
+  background-color: #03a9f4;
+  color: white;
+  border-radius: 5;
+}

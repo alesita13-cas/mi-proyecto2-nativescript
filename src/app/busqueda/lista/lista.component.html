@@ -1,0 +1,41 @@
+<ActionBar title="Búsqueda"></ActionBar>
+
+<StackLayout>
+  <TextField
+    hint="Buscar..."
+    [(ngModel)]="busqueda"
+    minimoTresCaracteres
+    class="search-field">
+  </TextField>
+
+  <Label
+    text="Mínimo 3 caracteres"
+    class="error-label"
+    *ngIf="busqueda.length > 0 && busqueda.length < 3">
+  </Label>
+
+  <Button text="🔔 Notificar" (tap)="mostrarToast()" class="toast-btn"></Button>
+
+  <PullToRefresh (refresh)="onRefresh($event)">
+    <ListView [items]="items">
+      <ng-template let-item="item">
+        <FlexboxLayout flexDirection="row" class="item-container">
+          <StackLayout flexGrow="1">
+            <Label [text]="item.nombre" class="item-nombre"></Label>
+            <Label [text]="'Categoría: ' + item.categoria" class="item-categoria"></Label>
+            <Label [text]="'Precio: Q' + item.precio" class="item-precio"></Label>
+          </StackLayout>
+          <StackLayout>
+            <Label
+              text="⚙️"
+              class="icon-categoria"
+              (tap)="mostrarCategorias(item)"
+              (doubleTap)="onDoubleTap($event)">
+            </Label>
+            <Button text="Ver" (tap)="verDetalle(item.id)" class="btn-detalle"></Button>
+          </StackLayout>
+        </FlexboxLayout>
+      </ng-template>
+    </ListView>
+  </PullToRefresh>
+</StackLayout>

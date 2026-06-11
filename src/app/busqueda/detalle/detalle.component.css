@@ -1,0 +1,43 @@
+.container {
+  padding: 20;
+}
+
+.titulo {
+  font-size: 22;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 15;
+}
+
+.campo-label {
+  font-size: 14;
+  color: #666666;
+  margin-top: 10;
+}
+
+.campo-input {
+  margin: 5 0;
+  padding: 8;
+  border-width: 1;
+  border-color: #cccccc;
+  border-radius: 5;
+}
+
+.error-label {
+  color: red;
+  font-size: 12;
+  margin-bottom: 5;
+}
+
+.info-label {
+  font-size: 15;
+  color: #444444;
+  margin-top: 10;
+}
+
+.btn-guardar {
+  margin-top: 20;
+  background-color: #6200ee;
+  color: white;
+  border-radius: 5;
+}

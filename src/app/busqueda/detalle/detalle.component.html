@@ -1,0 +1,26 @@
+<ActionBar title="Detalle">
+  <NavigationButton text="Atrás" android.systemIcon="ic_menu_back" (tap)="goBack()"></NavigationButton>
+</ActionBar>
+
+<StackLayout class="container">
+  <Label text="Editar Producto" class="titulo"></Label>
+
+  <Label text="Nombre:" class="campo-label"></Label>
+  <TextField
+    [(ngModel)]="nombreEditado"
+    hint="Nombre del producto"
+    minimoTresCaracteres
+    class="campo-input">
+  </TextField>
+
+  <Label
+    text="Mínimo 3 caracteres requeridos"
+    class="error-label"
+    *ngIf="nombreEditado.length > 0 && nombreEditado.length < 3">
+  </Label>
+
+  <Label [text]="'Categoría: ' + item?.categoria" class="info-label"></Label>
+  <Label [text]="'Precio: Q' + item?.precio" class="info-label"></Label>
+
+  <Button text="Guardar" (tap)="guardar()" class="btn-guardar"></Button>
+</StackLayout>
